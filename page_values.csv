@@ -1,0 +1,334 @@
+key,value
+reg|desc|SENTTOT|mean,56.094549999999906
+reg|desc|SENTTOT|median,30
+reg|desc|SENTTOT|sd,70.16160232804519
+reg|desc|SENTTOT|min,0.03
+reg|desc|SENTTOT|max,720
+reg|corr_with_output|SENTTOT,1
+reg|desc|XFOLSOR|mean,20.219
+reg|desc|XFOLSOR|median,19
+reg|desc|XFOLSOR|sd,9.613295712421131
+reg|desc|XFOLSOR|min,1
+reg|desc|XFOLSOR|max,43
+reg|corr_with_output|XFOLSOR,0.7229929457148241
+reg|desc|XCRHISSR|mean,2.604
+reg|desc|XCRHISSR|median,2
+reg|desc|XCRHISSR|sd,1.7303693762252543
+reg|desc|XCRHISSR|min,1
+reg|desc|XCRHISSR|max,6
+reg|corr_with_output|XCRHISSR,0.2645338210989054
+reg|desc|AGE|mean,37.853
+reg|desc|AGE|median,37
+reg|desc|AGE|sd,10.930639042154386
+reg|desc|AGE|min,18
+reg|desc|AGE|max,79
+reg|corr_with_output|AGE,0.02697187789337057
+cls|desc|Recidivism_Within_3years|mean,0.569
+cls|desc|Recidivism_Within_3years|median,1
+cls|desc|Recidivism_Within_3years|sd,0.4954639083570935
+cls|desc|Recidivism_Within_3years|min,0
+cls|desc|Recidivism_Within_3years|max,1
+cls|corr_with_output|Recidivism_Within_3years,1
+cls|desc|Prior_Arrest_Episodes_Felony|mean,5.744
+cls|desc|Prior_Arrest_Episodes_Felony|median,5
+cls|desc|Prior_Arrest_Episodes_Felony|sd,3.1330943618538356
+cls|desc|Prior_Arrest_Episodes_Felony|min,0
+cls|desc|Prior_Arrest_Episodes_Felony|max,10
+cls|corr_with_output|Prior_Arrest_Episodes_Felony,0.2448208669654746
+cls|desc|Prior_Arrest_Episodes_Misd|mean,3.379
+cls|desc|Prior_Arrest_Episodes_Misd|median,3
+cls|desc|Prior_Arrest_Episodes_Misd|sd,2.2787170845788536
+cls|desc|Prior_Arrest_Episodes_Misd|min,0
+cls|desc|Prior_Arrest_Episodes_Misd|max,6
+cls|corr_with_output|Prior_Arrest_Episodes_Misd,0.21398216777004037
+cls|desc|Prior_Conviction_Episodes_Felony|mean,1.44
+cls|desc|Prior_Conviction_Episodes_Felony|median,1
+cls|desc|Prior_Conviction_Episodes_Felony|sd,1.1660873722666572
+cls|desc|Prior_Conviction_Episodes_Felony|min,0
+cls|desc|Prior_Conviction_Episodes_Felony|max,3
+cls|corr_with_output|Prior_Conviction_Episodes_Felony,0.13278434980478965
+cls|desc|Age_Group|mean,3.903
+cls|desc|Age_Group|median,4
+cls|desc|Age_Group|sd,1.8620037749849045
+cls|desc|Age_Group|min,1
+cls|desc|Age_Group|max,7
+cls|corr_with_output|Age_Group,-0.1299942443820818
+cls|desc|Education_Score|mean,1.772
+cls|desc|Education_Score|median,2
+cls|desc|Education_Score|sd,0.715910978075157
+cls|desc|Education_Score|min,1
+cls|desc|Education_Score|max,3
+cls|corr_with_output|Education_Score,-0.048731020413002944
+cls|desc|Prison_Years_Score|mean,1.287
+cls|desc|Prison_Years_Score|median,1
+cls|desc|Prison_Years_Score|sd,1.1044685830076155
+cls|desc|Prison_Years_Score|min,0
+cls|desc|Prison_Years_Score|max,3
+cls|corr_with_output|Prison_Years_Score,-0.17798989682873598
+reg|partition|n_train,700
+reg|partition|sum_train_ids,350889
+reg|bench|Degree 1|train|rmse,45.811129617463436
+reg|bench|Degree 1|cv|rmse,45.99745623818394
+reg|bench|Degree 1|test|rmse,54.10412742911091
+reg|coef|Degree 1|b0,54.192342857142826
+reg|coef|Degree 1|b1,49.84941817787373
+reg|tune|Degree 1|ridge|value,0.0017433288221999873
+reg|tune|Degree 1|ridge|cv_rmse,45.99733526592499
+reg|tune|Degree 1|ridge|test_rmse,54.105909939363336
+reg|tunecoef|Degree 1|ridge|b0,54.192342857142826
+reg|tunecoef|Degree 1|ridge|b1,49.76254159544099
+reg|tune|Degree 1|lasso|value,0
+reg|tune|Degree 1|lasso|cv_rmse,45.99745623818394
+reg|tune|Degree 1|lasso|test_rmse,54.10412742911091
+reg|tunecoef|Degree 1|lasso|b0,54.192342857142826
+reg|tunecoef|Degree 1|lasso|b1,49.84941817787373
+reg|bench|Degree 2|train|rmse,41.06474424323074
+reg|bench|Degree 2|cv|rmse,41.60289284970434
+reg|bench|Degree 2|test|rmse,50.50167182518291
+reg|coef|Degree 2|b0,54.192342857142826
+reg|coef|Degree 2|b1,44.017991491054396
+reg|coef|Degree 2|b2,21.14099863416809
+reg|tune|Degree 2|ridge|value,0.009236708571873866
+reg|tune|Degree 2|ridge|cv_rmse,41.59977626731141
+reg|tune|Degree 2|ridge|test_rmse,50.472910828069544
+reg|tunecoef|Degree 2|ridge|b0,54.192342857142826
+reg|tunecoef|Degree 2|ridge|b1,43.6392235119678
+reg|tunecoef|Degree 2|ridge|b2,21.050758200524395
+reg|tune|Degree 2|lasso|value,0.2592943797404667
+reg|tune|Degree 2|lasso|cv_rmse,41.60255501392842
+reg|tune|Degree 2|lasso|test_rmse,50.486816048668146
+reg|tunecoef|Degree 2|lasso|b0,54.192342857142826
+reg|tunecoef|Degree 2|lasso|b1,43.916228591980946
+reg|tunecoef|Degree 2|lasso|b2,21.03923573509594
+reg|bench|Degree 3|train|rmse,40.57413178198109
+reg|bench|Degree 3|cv|rmse,41.33003782401551
+reg|bench|Degree 3|test|rmse,49.8941589512013
+reg|coef|Degree 3|b0,54.192342857142826
+reg|coef|Degree 3|b1,33.63962933399301
+reg|coef|Degree 3|b2,16.787265197284434
+reg|coef|Degree 3|b3,13.84567600521977
+reg|tune|Degree 3|ridge|value,0.01610262027560939
+reg|tune|Degree 3|ridge|cv_rmse,41.322174348591446
+reg|tune|Degree 3|ridge|test_rmse,49.8385137101924
+reg|tunecoef|Degree 3|ridge|b0,54.192342857142826
+reg|tunecoef|Degree 3|ridge|b1,32.322081667118276
+reg|tunecoef|Degree 3|ridge|b2,16.30922427388979
+reg|tunecoef|Degree 3|ridge|b3,14.955543790637682
+reg|tune|Degree 3|lasso|value,0.2592943797404667
+reg|tune|Degree 3|lasso|cv_rmse,41.32950705516887
+reg|tune|Degree 3|lasso|test_rmse,49.87116848394164
+reg|tunecoef|Degree 3|lasso|b0,54.192342857142826
+reg|tunecoef|Degree 3|lasso|b1,33.50808842429733
+reg|tunecoef|Degree 3|lasso|b2,16.67301039259773
+reg|tunecoef|Degree 3|lasso|b3,13.88540257105844
+reg|bench|Degree 4|train|rmse,40.52693585287237
+reg|bench|Degree 4|cv|rmse,41.3058524732016
+reg|bench|Degree 4|test|rmse,49.63942146875546
+reg|coef|Degree 4|b0,54.192342857142826
+reg|coef|Degree 4|b1,36.58971145022409
+reg|coef|Degree 4|b2,12.089833811684626
+reg|coef|Degree 4|b3,8.657686554911173
+reg|coef|Degree 4|b4,7.32643424788564
+reg|tune|Degree 4|ridge|value,0.009236708571873866
+reg|tune|Degree 4|ridge|cv_rmse,41.30111913681054
+reg|tune|Degree 4|ridge|test_rmse,49.63185370809459
+reg|tunecoef|Degree 4|ridge|b0,54.192342857142826
+reg|tunecoef|Degree 4|ridge|b1,35.29791728653167
+reg|tunecoef|Degree 4|ridge|b2,12.263885828392741
+reg|tunecoef|Degree 4|ridge|b3,10.082911597185175
+reg|tunecoef|Degree 4|ridge|b4,6.576847274393321
+reg|tune|Degree 4|lasso|value,0.45203536563602453
+reg|tune|Degree 4|lasso|cv_rmse,41.30479948118567
+reg|tune|Degree 4|lasso|test_rmse,49.60070193012984
+reg|tunecoef|Degree 4|lasso|b0,54.192342857142826
+reg|tunecoef|Degree 4|lasso|b1,36.29226397997935
+reg|tunecoef|Degree 4|lasso|b2,11.999131347476526
+reg|tunecoef|Degree 4|lasso|b3,8.846753069439474
+reg|tunecoef|Degree 4|lasso|b4,7.157239525713253
+reg|bench|Spline|train|rmse,40.54444797057001
+reg|bench|Spline|cv|rmse,41.324541024655225
+reg|bench|Spline|test|rmse,50.14206008889008
+reg|coef|Spline|b0,54.192342857142826
+reg|coef|Spline|b1,-0.5530739007745933
+reg|coef|Spline|b2,146.46725271695556
+reg|coef|Spline|b3,-175.90008922130178
+reg|coef|Spline|b4,86.262195818068
+reg|knot|Spline|1,12
+reg|knot|Spline|2,19
+reg|knot|Spline|3,27
+reg|tune|Spline|setting|value,4
+reg|tune|Spline|setting|cv_rmse,41.322701670462415
+reg|tune|Spline|setting|test_rmse,50.05113269761744
+reg|bench|Multivariate linear|train|rmse,43.39949639274802
+reg|bench|Multivariate linear|cv|rmse,43.74003949586926
+reg|bench|Multivariate linear|test|rmse,53.197130406891446
+reg|coef|Multivariate linear|b0,54.192342857142826
+reg|coef|Multivariate linear|b1,48.15718091514508
+reg|coef|Multivariate linear|b2,14.775200888327067
+reg|coef|Multivariate linear|b3,-0.2678497443411169
+reg|tune|Multivariate linear|ridge|value,0.009236708571873866
+reg|tune|Multivariate linear|ridge|cv_rmse,43.73811935513326
+reg|tune|Multivariate linear|ridge|test_rmse,53.2113295360072
+reg|tunecoef|Multivariate linear|ridge|b0,54.192342857142826
+reg|tunecoef|Multivariate linear|ridge|b1,47.723270644997356
+reg|tunecoef|Multivariate linear|ridge|b2,14.6893130356296
+reg|tunecoef|Multivariate linear|ridge|b3,-0.23397375600762105
+reg|tune|Multivariate linear|lasso|value,1.3738237958832624
+reg|tune|Multivariate linear|lasso|cv_rmse,43.70767653152278
+reg|tune|Multivariate linear|lasso|test_rmse,53.21056303015063
+reg|tunecoef|Multivariate linear|lasso|b0,54.192342857142826
+reg|tunecoef|Multivariate linear|lasso|b1,47.52153529356809
+reg|tunecoef|Multivariate linear|lasso|b2,14.158781811267191
+reg|tunecoef|Multivariate linear|lasso|b3,0
+reg|bench|KNN regression|train|rmse,37.39238972152512
+reg|bench|KNN regression|cv|rmse,40.758968579978024
+reg|bench|KNN regression|test|rmse,53.74140863984116
+reg|tune|KNN regression|setting|value,11
+reg|tune|KNN regression|setting|cv_rmse,40.122832631419776
+reg|tune|KNN regression|setting|test_rmse,53.71996972959589
+reg|selected|index,7
+cls|partition|n_train,700
+cls|partition|sum_train_ids,350889
+cls|bench|M1 LPM|train|acc,0.6785714285714286
+cls|bench|M1 LPM|train|auc,0.7333264162689355
+cls|bench|M1 LPM|cv|acc,0.6785714285714286
+cls|bench|M1 LPM|cv|auc,0.7194188110043218
+cls|bench|M1 LPM|test|acc,0.6533333333333333
+cls|bench|M1 LPM|test|auc,0.6868956394818464
+cls|coef|M1 LPM|b0,0.5642857142857143
+cls|coef|M1 LPM|b1,0.10716633858055163
+cls|coef|M1 LPM|b2,0.08515337953822727
+cls|coef|M1 LPM|b3,0.025841961525161845
+cls|coef|M1 LPM|b4,-0.120219279605473
+cls|coef|M1 LPM|b5,0.01536630218371439
+cls|coef|M1 LPM|b6,-0.06580068787461034
+cls|confusion|M1 LPM|tn,60
+cls|confusion|M1 LPM|fp,66
+cls|confusion|M1 LPM|fn,38
+cls|confusion|M1 LPM|tp,136
+cls|tune|M1 LPM|ridge|value,0.003562247890262444
+cls|tune|M1 LPM|ridge|cv_acc,0.6785714285714286
+cls|tune|M1 LPM|ridge|test_acc,0.6533333333333333
+cls|tune|M1 LPM|ridge|cv_auc,0.7195481110897564
+cls|tune|M1 LPM|ridge|test_auc,0.6868500273672687
+cls|tunecoef|M1 LPM|ridge|b0,0.5642857142857143
+cls|tunecoef|M1 LPM|ridge|b1,0.10652034107733355
+cls|tunecoef|M1 LPM|ridge|b2,0.08496062851363553
+cls|tunecoef|M1 LPM|ridge|b3,0.025962463649502134
+cls|tunecoef|M1 LPM|ridge|b4,-0.11950092758286943
+cls|tunecoef|M1 LPM|ridge|b5,0.01514104921618641
+cls|tunecoef|M1 LPM|ridge|b6,-0.06569552095717365
+cls|tune|M1 LPM|lasso|value,0.00032903445623126676
+cls|tune|M1 LPM|lasso|cv_acc,0.6785714285714286
+cls|tune|M1 LPM|lasso|test_acc,0.6533333333333333
+cls|tune|M1 LPM|lasso|cv_auc,0.719460039616979
+cls|tune|M1 LPM|lasso|test_auc,0.6868500273672687
+cls|tunecoef|M1 LPM|lasso|b0,0.5642857142857143
+cls|tunecoef|M1 LPM|lasso|b1,0.10704011710632189
+cls|tunecoef|M1 LPM|lasso|b2,0.08503013738898725
+cls|tunecoef|M1 LPM|lasso|b3,0.025664200762206556
+cls|tunecoef|M1 LPM|lasso|b4,-0.11987006075297894
+cls|tunecoef|M1 LPM|lasso|b5,0.015122221386125272
+cls|tunecoef|M1 LPM|lasso|b6,-0.06568426353794582
+cls|bench|M2 Logit|train|acc,0.6785714285714286
+cls|bench|M2 Logit|train|auc,0.7337082382236979
+cls|bench|M2 Logit|cv|acc,0.6771428571428572
+cls|bench|M2 Logit|cv|auc,0.720276119026153
+cls|bench|M2 Logit|test|acc,0.6533333333333333
+cls|bench|M2 Logit|test|auc,0.68817277869002
+cls|coef|M2 Logit|b0,0.2840198746417664
+cls|coef|M2 Logit|b1,0.5065150834525636
+cls|coef|M2 Logit|b2,0.3892417605484047
+cls|coef|M2 Logit|b3,0.12263037274024242
+cls|coef|M2 Logit|b4,-0.5760878270557727
+cls|coef|M2 Logit|b5,0.07256139003832335
+cls|coef|M2 Logit|b6,-0.30730526944064346
+cls|confusion|M2 Logit|tn,61
+cls|confusion|M2 Logit|fp,65
+cls|confusion|M2 Logit|fn,39
+cls|confusion|M2 Logit|tp,135
+cls|tune|M2 Logit|ridge|value,0.011721022975334805
+cls|tune|M2 Logit|ridge|cv_acc,0.6785714285714286
+cls|tune|M2 Logit|ridge|test_acc,0.65
+cls|tune|M2 Logit|ridge|cv_auc,0.720005135755588
+cls|tune|M2 Logit|ridge|test_auc,0.6847518700966977
+cls|tunecoef|M2 Logit|ridge|b0,0.2808611618432026
+cls|tunecoef|M2 Logit|ridge|b1,0.4182817427318952
+cls|tunecoef|M2 Logit|ridge|b2,0.3542019626713804
+cls|tunecoef|M2 Logit|ridge|b3,0.12800541841451266
+cls|tunecoef|M2 Logit|ridge|b4,-0.4697690643770611
+cls|tunecoef|M2 Logit|ridge|b5,0.044851665579777135
+cls|tunecoef|M2 Logit|ridge|b6,-0.28310752842246
+cls|tune|M2 Logit|lasso|value,0
+cls|tune|M2 Logit|lasso|cv_acc,0.6771428571428572
+cls|tune|M2 Logit|lasso|test_acc,0.6533333333333333
+cls|tune|M2 Logit|lasso|cv_auc,0.720276119026153
+cls|tune|M2 Logit|lasso|test_auc,0.68817277869002
+cls|tunecoef|M2 Logit|lasso|b0,0.2840198746417664
+cls|tunecoef|M2 Logit|lasso|b1,0.5065150834525636
+cls|tunecoef|M2 Logit|lasso|b2,0.3892417605484047
+cls|tunecoef|M2 Logit|lasso|b3,0.12263037274024242
+cls|tunecoef|M2 Logit|lasso|b4,-0.5760878270557727
+cls|tunecoef|M2 Logit|lasso|b5,0.07256139003832335
+cls|tunecoef|M2 Logit|lasso|b6,-0.30730526944064346
+cls|bench|M3 Probit|train|acc,0.6785714285714286
+cls|bench|M3 Probit|train|auc,0.7334758248599295
+cls|bench|M3 Probit|cv|acc,0.6785714285714286
+cls|bench|M3 Probit|cv|auc,0.7198177374337444
+cls|bench|M3 Probit|test|acc,0.65
+cls|bench|M3 Probit|test|auc,0.6868044152526911
+cls|coef|M3 Probit|b0,0.1771495037518804
+cls|coef|M3 Probit|b1,0.30085690145310245
+cls|coef|M3 Probit|b2,0.2371659164175325
+cls|coef|M3 Probit|b3,0.07333941605758781
+cls|coef|M3 Probit|b4,-0.34063691293268145
+cls|coef|M3 Probit|b5,0.04473713488680637
+cls|coef|M3 Probit|b6,-0.18498809993020593
+cls|confusion|M3 Probit|tn,60
+cls|confusion|M3 Probit|fp,66
+cls|confusion|M3 Probit|fn,39
+cls|confusion|M3 Probit|tp,135
+cls|tune|M3 Probit|ridge|value,0.002395026619987486
+cls|tune|M3 Probit|ridge|cv_acc,0.6799999999999999
+cls|tune|M3 Probit|ridge|test_acc,0.65
+cls|tune|M3 Probit|ridge|cv_auc,0.7198960648159286
+cls|tune|M3 Probit|ridge|test_auc,0.6864395183360701
+cls|tunecoef|M3 Probit|ridge|b0,0.17698158951246026
+cls|tunecoef|M3 Probit|ridge|b1,0.29619928717025834
+cls|tunecoef|M3 Probit|ridge|b2,0.23561067632399676
+cls|tunecoef|M3 Probit|ridge|b3,0.07403704346626556
+cls|tunecoef|M3 Probit|ridge|b4,-0.335385733094021
+cls|tunecoef|M3 Probit|ridge|b5,0.04313624477528441
+cls|tunecoef|M3 Probit|ridge|b6,-0.1840354058161684
+cls|tune|M3 Probit|lasso|value,0.0004893900918477494
+cls|tune|M3 Probit|lasso|cv_acc,0.6799999999999999
+cls|tune|M3 Probit|lasso|test_acc,0.65
+cls|tune|M3 Probit|lasso|cv_auc,0.719939160783367
+cls|tune|M3 Probit|lasso|test_auc,0.6866675789089582
+cls|tunecoef|M3 Probit|lasso|b0,0.17707154039027273
+cls|tunecoef|M3 Probit|lasso|b1,0.30002363505002605
+cls|tunecoef|M3 Probit|lasso|b2,0.236407211265053
+cls|tunecoef|M3 Probit|lasso|b3,0.07238428752966296
+cls|tunecoef|M3 Probit|lasso|b4,-0.33860766425303584
+cls|tunecoef|M3 Probit|lasso|b5,0.043432904801753144
+cls|tunecoef|M3 Probit|lasso|b6,-0.1842860730607643
+cls|bench|M4 KNN|train|acc,0.6814285714285714
+cls|bench|M4 KNN|train|auc,0.7391201494085909
+cls|bench|M4 KNN|cv|acc,0.6285714285714287
+cls|bench|M4 KNN|cv|auc,0.6364980986826249
+cls|bench|M4 KNN|test|acc,0.6333333333333333
+cls|bench|M4 KNN|test|auc,0.6416712278781245
+cls|confusion|M4 KNN|tn,59
+cls|confusion|M4 KNN|fp,67
+cls|confusion|M4 KNN|fn,43
+cls|confusion|M4 KNN|tp,131
+cls|tune|M4 KNN|setting|value,151
+cls|tune|M4 KNN|setting|cv_acc,0.6557142857142858
+cls|tune|M4 KNN|setting|test_acc,0.6333333333333333
+cls|tune|M4 KNN|setting|cv_auc,0.6955949966751098
+cls|tune|M4 KNN|setting|test_auc,0.6606458675424193
+cls|selected|index,1
+cls|lpm|train_below0,3
+cls|lpm|train_above1,2
+cls|lpm|test_below0,2
+cls|lpm|test_above1,0
