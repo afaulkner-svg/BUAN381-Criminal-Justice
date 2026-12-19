@@ -2,7 +2,7 @@
 
 **Project:** Predictive Analytics in Criminal Justice: Federal Sentencing and Criminal Recidivism
 
-This document summarizes the AI-assisted development process using the instructor’s recommended prompt structure, adapted to the selected criminal justice datasets. It is not a verbatim transcript of prompts actually sent.
+This document summarizes the AI-assisted development process using the instructor’s recommended prompt structure, adapted to the selected criminal justice datasets. 
 
 ## Prompt 1. Set the context and get a plan
 
